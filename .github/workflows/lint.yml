@@ -16,10 +16,10 @@ jobs:
   awesome-lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0 # awesome-lint inspects the git remote/history
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
       - run: npx awesome-lint
@@ -29,7 +29,7 @@ jobs:
     permissions:
       issues: write # only used by the schedule-only report step below
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Check links
         id: lychee
         uses: lycheeverse/lychee-action@v2
@@ -48,7 +48,7 @@ jobs:
   readme-generated:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: oven-sh/setup-bun@v2
       - name: README.md must match a fresh build from data/
         run: |
