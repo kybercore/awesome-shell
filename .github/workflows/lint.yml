@@ -1,0 +1,56 @@
+name: Lint
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  schedule:
+    # Weekly link check (Mondays 06:00 UTC) - catches link rot in merged entries
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  awesome-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # awesome-lint inspects the git remote/history
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npx awesome-lint
+
+  lychee:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write # only used by the schedule-only report step below
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # Fail PRs on broken links; on the weekly schedule, report instead of failing
+          fail: ${{ github.event_name == 'pull_request' }}
+          args: --root-dir "${{ github.workspace }}" --cache --max-cache-age 1d --verbose ./README.md
+      - name: Create issue from report (schedule only)
+        if: ${{ github.event_name == 'schedule' && steps.lychee.outputs.exit_code != 0 }}
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: Link Checker Report
+          content-filepath: ./lychee/out.md
+          labels: report, automated issue
+
+  readme-generated:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - name: README.md must match a fresh build from data/
+        run: |
+          bun run scripts/build.ts
+          git diff --exit-code README.md

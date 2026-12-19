@@ -1,0 +1,33 @@
+name: Refresh stars
+
+on:
+  schedule:
+    # Weekly (Mondays 07:00 UTC)
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - name: Refresh star counts from GitHub
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bun run scripts/refresh-stars.ts
+      - name: Rebuild README.md
+        run: bun run scripts/build.ts
+      - name: Open a pull request if anything changed
+        uses: peter-evans/create-pull-request@v6
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "chore: refresh star counts"
+          branch: chore/refresh-stars
+          title: "chore: refresh star counts"
+          body: "Automated weekly refresh of `stars`/`archived`/`last_push` in `data/entries.json` and the regenerated `README.md` (badges are live shields.io badges; stored counts drive sorting only)."
+          delete-branch: true

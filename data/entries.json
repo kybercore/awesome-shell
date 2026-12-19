@@ -1,0 +1,3384 @@
+[
+  {
+    "name": "antidote",
+    "url": "https://github.com/mattmc3/antidote",
+    "description": "Static Zsh plugin manager that generates a cache for fast startup and supports Oh My Zsh plugins.",
+    "section": "custom-frameworks",
+    "repo": "mattmc3/antidote",
+    "stars": 1848,
+    "archived": false,
+    "last_push": "2026-12-01",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "antigen",
+    "url": "https://github.com/zsh-users/antigen",
+    "description": "Zsh plugin manager that also handles prompt themes and legacy Oh My Zsh plugins.",
+    "section": "custom-frameworks",
+    "repo": "zsh-users/antigen",
+    "stars": 8370,
+    "archived": false,
+    "last_push": "2026-10-09",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "bash-it",
+    "url": "https://github.com/Bash-it/bash-it",
+    "description": "Bash framework collecting aliases, completions, themes, and plugins from the community.",
+    "section": "custom-frameworks",
+    "repo": "Bash-it/bash-it",
+    "stars": 15321,
+    "archived": false,
+    "last_push": "2026-12-16",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "basher",
+    "url": "https://github.com/basherpm/basher",
+    "description": "Package manager that installs and manages shell scripts and snippets from Git repositories.",
+    "section": "custom-frameworks",
+    "repo": "basherpm/basher",
+    "stars": 1304,
+    "archived": false,
+    "last_push": "2025-11-18",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "bpkg",
+    "url": "https://github.com/bpkg/bpkg",
+    "description": "Lightweight Bash package manager for installing shell scripts and utilities.",
+    "section": "custom-frameworks",
+    "repo": "bpkg/bpkg",
+    "stars": 1978,
+    "archived": false,
+    "last_push": "2025-07-07",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "fisher",
+    "url": "https://github.com/jorgebucaran/fisher",
+    "description": "Plugin manager for Fish that installs, updates, and removes plugins and themes from the command line.",
+    "section": "custom-frameworks",
+    "repo": "jorgebucaran/fisher",
+    "stars": 9488,
+    "archived": false,
+    "last_push": "2026-12-17",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "Oh My Zsh",
+    "url": "https://github.com/ohmyzsh/ohmyzsh",
+    "description": "Community-driven framework that packages Zsh configuration, hundreds of plugins, and themes behind one installer.",
+    "section": "custom-frameworks",
+    "repo": "ohmyzsh/ohmyzsh",
+    "stars": 191376,
+    "archived": false,
+    "last_push": "2026-12-16",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "oh-my-bash",
+    "url": "https://github.com/ohmybash/oh-my-bash",
+    "description": "Community framework that turns Bash into a plugin- and theme-driven shell with automatic updates.",
+    "section": "custom-frameworks",
+    "repo": "ohmybash/oh-my-bash",
+    "stars": 7794,
+    "archived": false,
+    "last_push": "2026-10-28",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "oh-my-fish",
+    "url": "https://github.com/oh-my-fish/oh-my-fish",
+    "description": "Framework for managing Fish shell configuration, plugins, and themes.",
+    "section": "custom-frameworks",
+    "repo": "oh-my-fish/oh-my-fish",
+    "stars": 11437,
+    "archived": false,
+    "last_push": "2026-09-30",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "prezto",
+    "url": "https://github.com/sorin-ionescu/prezto",
+    "description": "Modular Zsh configuration framework focused on fast startup and organized plugin modules.",
+    "section": "custom-frameworks",
+    "repo": "sorin-ionescu/prezto",
+    "stars": 14592,
+    "archived": false,
+    "last_push": "2026-11-19",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "sheldon",
+    "url": "https://github.com/rossmacarthur/sheldon",
+    "description": "Fast, configurable Zsh plugin manager with a single TOML config.",
+    "section": "custom-frameworks",
+    "repo": "rossmacarthur/sheldon",
+    "stars": 1622,
+    "archived": false,
+    "last_push": "2026-12-01",
+    "source": [
+      "curated"
+    ]
+  },
+  {
+    "name": "zimfw",
+    "url": "https://github.com/zimfw/zimfw",
+    "description": "Zsh framework built around fast startup, modular plugins, and themes.",
+    "section": "custom-frameworks",
+    "repo": "zimfw/zimfw",
+    "stars": 4736,
+    "archived": false,
+    "last_push": "2026-12-04",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "zinit",
+    "url": "https://github.com/zdharma-continuum/zinit",
+    "description": "Fast, flexible Zsh plugin manager with turbo loading and support for annexes.",
+    "section": "custom-frameworks",
+    "repo": "zdharma-continuum/zinit",
+    "stars": 4922,
+    "archived": false,
+    "last_push": "2026-12-17",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "bash-completion",
+    "url": "https://github.com/scop/bash-completion",
+    "description": "Programmable completion library that supplies Bash completion functions for many common commands.",
+    "section": "custom-plugins",
+    "repo": "scop/bash-completion",
+    "stars": 3569,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "carapace",
+    "url": "https://github.com/carapace-sh/carapace",
+    "description": "Multi-shell completion library and generator for CLI tools.",
+    "section": "custom-plugins",
+    "repo": "carapace-sh/carapace",
+    "stars": 1518,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "curated"
+    ]
+  },
+  {
+    "name": "fzf-tab",
+    "url": "https://github.com/Aloxaf/fzf-tab",
+    "description": "Replaces Zsh's completion menu with fzf-powered fuzzy filtering.",
+    "section": "custom-plugins",
+    "repo": "Aloxaf/fzf-tab",
+    "stars": 5012,
+    "archived": false,
+    "last_push": "2026-06-04",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "zsh-abbr",
+    "url": "https://github.com/olets/zsh-abbr",
+    "description": "Auto-expanding abbreviations for Zsh that behave like aliases at the command line.",
+    "section": "custom-plugins",
+    "repo": "olets/zsh-abbr",
+    "stars": 815,
+    "archived": false,
+    "last_push": "2026-12-07",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "zsh-autocomplete",
+    "url": "https://github.com/marlonrichert/zsh-autocomplete",
+    "description": "Asynchronous real-time type-ahead completion for Zsh.",
+    "section": "custom-plugins",
+    "repo": "marlonrichert/zsh-autocomplete",
+    "stars": 6826,
+    "archived": false,
+    "last_push": "2026-12-04",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "zsh-autosuggestions",
+    "url": "https://github.com/zsh-users/zsh-autosuggestions",
+    "description": "Adds Fish-style suggestions from history and completions as you type in Zsh.",
+    "section": "custom-plugins",
+    "repo": "zsh-users/zsh-autosuggestions",
+    "stars": 36271,
+    "archived": false,
+    "last_push": "2025-06-24",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "zsh-completions",
+    "url": "https://github.com/zsh-users/zsh-completions",
+    "description": "Large collection of additional completion definitions for Zsh.",
+    "section": "custom-plugins",
+    "repo": "zsh-users/zsh-completions",
+    "stars": 7938,
+    "archived": false,
+    "last_push": "2026-12-14",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "zsh-history-substring-search",
+    "url": "https://github.com/zsh-users/zsh-history-substring-search",
+    "description": "Zsh port of Fish history search that matches the current line against shell history with the up and down arrows.",
+    "section": "custom-plugins",
+    "repo": "zsh-users/zsh-history-substring-search",
+    "stars": 3125,
+    "archived": false,
+    "last_push": "2026-09-18",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "zsh-syntax-highlighting",
+    "url": "https://github.com/zsh-users/zsh-syntax-highlighting",
+    "description": "Provides real-time syntax highlighting on the Zsh command line.",
+    "section": "custom-plugins",
+    "repo": "zsh-users/zsh-syntax-highlighting",
+    "stars": 23119,
+    "archived": false,
+    "last_push": "2026-12-12",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "zsh-vi-mode",
+    "url": "https://github.com/jeffreytse/zsh-vi-mode",
+    "description": "Vi/Vim-style modal editing for Zsh with a rich set of keybindings.",
+    "section": "custom-plugins",
+    "repo": "jeffreytse/zsh-vi-mode",
+    "stars": 4504,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "bash-git-prompt",
+    "url": "https://github.com/magicmonty/bash-git-prompt",
+    "description": "Informative Bash prompt that surfaces Git repository status and branch details.",
+    "section": "custom-prompts",
+    "repo": "magicmonty/bash-git-prompt",
+    "stars": 6940,
+    "archived": false,
+    "last_push": "2026-11-16",
+    "source": [
+      "alebcay",
+      "uhub"
+    ]
+  },
+  {
+    "name": "bullet-train-oh-my-zsh-theme",
+    "url": "https://github.com/caiogondim/bullet-train.zsh",
+    "description": "Powerline-inspired Zsh theme modeled after the bullet-train Vim status line.",
+    "section": "custom-prompts",
+    "repo": "caiogondim/bullet-train.zsh",
+    "stars": 2834,
+    "archived": false,
+    "last_push": "2024-07-29",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "Gogh",
+    "url": "https://github.com/Gogh-Co/Gogh",
+    "description": "Collection of terminal color schemes with installers for popular terminal emulators.",
+    "section": "custom-prompts",
+    "repo": "Gogh-Co/Gogh",
+    "stars": 10383,
+    "archived": false,
+    "last_push": "2026-12-08",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "liquidprompt",
+    "url": "https://github.com/liquidprompt/liquidprompt",
+    "description": "Adaptive prompt for Bash and Zsh that shows only relevant context such as Git, jobs, and system load.",
+    "section": "custom-prompts",
+    "repo": "liquidprompt/liquidprompt",
+    "stars": 4693,
+    "archived": false,
+    "last_push": "2026-09-13",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "oh-my-git",
+    "url": "https://github.com/arialdomartini/oh-my-git",
+    "description": "Opinionated Git prompt for Bash and Zsh with rich repository status display.",
+    "section": "custom-prompts",
+    "repo": "arialdomartini/oh-my-git",
+    "stars": 3712,
+    "archived": false,
+    "last_push": "2022-06-30",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "oh-my-posh",
+    "url": "https://github.com/JanDeDobbeleer/oh-my-posh",
+    "description": "Cross-platform prompt theme engine with a large library of ready-made themes.",
+    "section": "custom-prompts",
+    "repo": "JanDeDobbeleer/oh-my-posh",
+    "stars": 23892,
+    "archived": false,
+    "last_push": "2026-12-17",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "powerlevel10k",
+    "url": "https://github.com/romkatv/powerlevel10k",
+    "description": "Fast, highly customizable Zsh prompt with an interactive setup wizard and Git, runtime, and cloud segments.",
+    "section": "custom-prompts",
+    "repo": "romkatv/powerlevel10k",
+    "stars": 55460,
+    "archived": false,
+    "last_push": "2026-12-09",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "pure",
+    "url": "https://github.com/sindresorhus/pure",
+    "description": "Minimal, fast Zsh prompt with asynchronous Git status and a clean two-line layout.",
+    "section": "custom-prompts",
+    "repo": "sindresorhus/pure",
+    "stars": 14492,
+    "archived": false,
+    "last_push": "2026-12-09",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "Pure Fish",
+    "url": "https://github.com/pure-fish/pure",
+    "description": "Minimal, fast Fish prompt inspired by sindresorhus/pure.",
+    "section": "custom-prompts",
+    "repo": "pure-fish/pure",
+    "stars": 1621,
+    "archived": false,
+    "last_push": "2026-12-14",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "spaceship-prompt",
+    "url": "https://github.com/spaceship-prompt/spaceship-prompt",
+    "description": "Minimal, customizable Zsh prompt that surfaces context for Git, runtimes, and cloud tools.",
+    "section": "custom-prompts",
+    "repo": "spaceship-prompt/spaceship-prompt",
+    "stars": 20619,
+    "archived": false,
+    "last_push": "2026-11-25",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "starship",
+    "url": "https://github.com/starship/starship",
+    "description": "Fast cross-shell prompt written in Rust with a configurable module system.",
+    "section": "custom-prompts",
+    "repo": "starship/starship",
+    "stars": 61229,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "tide",
+    "url": "https://github.com/IlanCosman/tide",
+    "description": "Configurable Fish prompt with a setup wizard and built-in Git, language, and cloud segments.",
+    "section": "custom-prompts",
+    "repo": "IlanCosman/tide",
+    "stars": 4326,
+    "archived": false,
+    "last_push": "2026-12-17",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "AGS",
+    "url": "https://github.com/Aylur/ags",
+    "description": "GJS and GTK framework for building Wayland desktop shells with panels and widgets.",
+    "section": "desktop-frameworks",
+    "repo": "Aylur/ags",
+    "stars": 3123,
+    "archived": false,
+    "last_push": "2026-11-04",
+    "source": [
+      "codeberg"
+    ]
+  },
+  {
+    "name": "Fabric",
+    "url": "https://github.com/Fabric-Development/fabric",
+    "description": "Python framework for building desktop widgets and Wayland shells, used by Ax-Shell and Modus.",
+    "section": "desktop-frameworks",
+    "repo": "Fabric-Development/fabric",
+    "stars": 1416,
+    "archived": false,
+    "last_push": "2026-12-15",
+    "source": [
+      "codeberg"
+    ]
+  },
+  {
+    "name": "Quickshell",
+    "url": "https://github.com/quickshell-mirror/quickshell",
+    "description": "QtQuick toolkit for building Wayland and X11 desktop shells with panels, widgets and notifications.",
+    "section": "desktop-frameworks",
+    "repo": "quickshell-mirror/quickshell",
+    "stars": 3305,
+    "archived": false,
+    "last_push": "2026-10-22",
+    "source": [
+      "codeberg"
+    ]
+  },
+  {
+    "name": "Ax-Shell",
+    "url": "https://github.com/Axenide/Ax-Shell",
+    "description": "Hackable Hyprland desktop shell built on the Fabric Python framework.",
+    "section": "desktop-shells",
+    "repo": "Axenide/Ax-Shell",
+    "stars": 1557,
+    "archived": true,
+    "last_push": "2026-01-29",
+    "source": [
+      "codeberg"
+    ]
+  },
+  {
+    "name": "Caelestia Shell",
+    "url": "https://github.com/caelestia-dots/shell",
+    "description": "Fluid, morphing Wayland desktop shell built with Quickshell for Hyprland-centred setups.",
+    "section": "desktop-shells",
+    "repo": "caelestia-dots/shell",
+    "stars": 13802,
+    "archived": false,
+    "last_push": "2026-12-17",
+    "source": [
+      "codeberg"
+    ]
+  },
+  {
+    "name": "Dux Shell (DankMaterialShell)",
+    "url": "https://github.com/duxlabs-dev/dux-shell",
+    "description": "Wayland desktop shell in Qt Quick and Go with bar, lock screen, launcher, and notifications.",
+    "section": "desktop-shells",
+    "repo": "duxlabs-dev/dux-shell",
+    "stars": 9443,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "codeberg"
+    ]
+  },
+  {
+    "name": "Modus",
+    "url": "https://github.com/S4NKALP/Modus",
+    "description": "Modular, extensible Hyprland desktop shell written with the Fabric framework.",
+    "section": "desktop-shells",
+    "repo": "S4NKALP/Modus",
+    "stars": 341,
+    "archived": false,
+    "last_push": "2026-12-01",
+    "source": [
+      "codeberg"
+    ]
+  },
+  {
+    "name": "Noctalia",
+    "url": "https://github.com/noctalia-dev/noctalia",
+    "description": "Sleek, customizable Wayland desktop shell built with Quickshell for Hyprland, Niri and Sway setups.",
+    "section": "desktop-shells",
+    "repo": "noctalia-dev/noctalia",
+    "stars": 12803,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "codeberg"
+    ]
+  },
+  {
+    "name": "Nucleus Shell",
+    "url": "https://github.com/nucleus-hq/nucleus-shell",
+    "description": "Modular Wayland desktop shell with composable panels, launchers, and widgets in QML, C++, and JavaScript.",
+    "section": "desktop-shells",
+    "repo": "nucleus-hq/nucleus-shell",
+    "stars": 716,
+    "archived": false,
+    "last_push": "2026-12-12",
+    "source": [
+      "codeberg"
+    ]
+  },
+  {
+    "name": "Learning Modern Linux",
+    "url": "https://github.com/mhausenblas/modern-linux.info",
+    "description": "Companion site for the Learning Modern Linux book, covering the Linux command line and system internals.",
+    "section": "learn-books",
+    "repo": "mhausenblas/modern-linux.info",
+    "stars": 120,
+    "archived": false,
+    "last_push": "2025-04-08",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "TLDP Advanced Bash Scripting Guide",
+    "url": "https://tldp.org/LDP/abs/html",
+    "description": "Comprehensive book-length guide to Bash scripting with many examples.",
+    "section": "learn-books",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "Wikibooks Bash Shell Scripting",
+    "url": "https://en.wikibooks.org/wiki/Bash_Shell_Scripting",
+    "description": "Collaborative wiki-based book covering Bash from basics to advanced topics.",
+    "section": "learn-books",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "awesome-cheatsheets",
+    "url": "https://github.com/skywind3000/awesome-cheatsheets",
+    "description": "Chinese-language collection of cheat sheets for programming languages, frameworks, and CLI tools.",
+    "section": "learn-cheatsheets",
+    "repo": "skywind3000/awesome-cheatsheets",
+    "stars": 12628,
+    "archived": false,
+    "last_push": "2026-09-02",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "cheatsheets",
+    "url": "https://github.com/cheat/cheatsheets",
+    "description": "Community-sourced cheat sheets designed for the cheat command.",
+    "section": "learn-cheatsheets",
+    "repo": "cheat/cheatsheets",
+    "stars": 2061,
+    "archived": false,
+    "last_push": "2024-08-06",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "explainshell",
+    "url": "https://github.com/idank/explainshell",
+    "description": "Explains command-line options by matching arguments to manual pages.",
+    "section": "learn-cheatsheets",
+    "repo": "idank/explainshell",
+    "stars": 14392,
+    "archived": false,
+    "last_push": "2026-08-26",
+    "source": [
+      "curated"
+    ]
+  },
+  {
+    "name": "navi",
+    "url": "https://github.com/denisidoro/navi",
+    "description": "Interactive command-line cheatsheet browser that integrates with fzf.",
+    "section": "learn-cheatsheets",
+    "repo": "denisidoro/navi",
+    "stars": 17941,
+    "archived": false,
+    "last_push": "2026-10-16",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "tealdeer",
+    "url": "https://github.com/tealdeer-rs/tealdeer",
+    "description": "Fast tldr client providing practical command examples.",
+    "section": "learn-cheatsheets",
+    "repo": "tealdeer-rs/tealdeer",
+    "stars": 6737,
+    "archived": false,
+    "last_push": "2026-12-05",
+    "source": [
+      "curated"
+    ]
+  },
+  {
+    "name": "Bash Hackers Wiki",
+    "url": "https://web.archive.org/web/20230406205817/https://wiki.bash-hackers.org",
+    "description": "Community wiki documenting Bash features, pitfalls, and advanced techniques.",
+    "section": "learn-guides",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "Bash Official Reference Manual",
+    "url": "https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html",
+    "description": "Official GNU Bash reference manual covering syntax, built-ins, and expansions.",
+    "section": "learn-guides",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "Command-line-text-processing",
+    "url": "https://github.com/learnbyexample/Command-line-text-processing",
+    "description": "Guide to command-line text processing covering grep, sed, awk, sort, and more.",
+    "section": "learn-guides",
+    "repo": "learnbyexample/Command-line-text-processing",
+    "stars": 10182,
+    "archived": true,
+    "last_push": "2024-06-05",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "Google's Shell Style Guide",
+    "url": "https://google.github.io/styleguide/shellguide.html",
+    "description": "Google's style recommendations for writing maintainable shell scripts.",
+    "section": "learn-guides",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "Learn Bash",
+    "url": "https://github.com/Idnan/bash-guide",
+    "description": "Practical guide covering Bash basics through scripting techniques.",
+    "section": "learn-guides",
+    "repo": "Idnan/bash-guide",
+    "stars": 12472,
+    "archived": false,
+    "last_push": "2024-08-11",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "pure-bash-bible",
+    "url": "https://github.com/dylanaraps/pure-bash-bible",
+    "description": "Book of pure Bash alternatives to external commands.",
+    "section": "learn-guides",
+    "repo": "dylanaraps/pure-bash-bible",
+    "stars": 41698,
+    "archived": true,
+    "last_push": "2023-11-28",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "pure-sh-bible",
+    "url": "https://github.com/dylanaraps/pure-sh-bible",
+    "description": "Book of pure POSIX sh alternatives to external commands.",
+    "section": "learn-guides",
+    "repo": "dylanaraps/pure-sh-bible",
+    "stars": 7731,
+    "archived": true,
+    "last_push": "2023-12-31",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "Shell Field Guide",
+    "url": "https://raimonster.com/scripting-field-guide",
+    "description": "Field-tested guide to shell scripting and command-line work.",
+    "section": "learn-guides",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "The Art of Command Line",
+    "url": "https://github.com/jlevy/the-art-of-command-line",
+    "description": "Concise, widely read guide to command-line fluency and productivity.",
+    "section": "learn-guides",
+    "repo": "jlevy/the-art-of-command-line",
+    "stars": 162957,
+    "archived": false,
+    "last_push": "2024-06-25",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "TLDP Bash Programming Intro",
+    "url": "https://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO.html",
+    "description": "Introductory TLDP guide to Bash programming and shell scripting.",
+    "section": "learn-guides",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "Unofficial Bash Strict Mode",
+    "url": "https://redsymbol.net/articles/unofficial-bash-strict-mode",
+    "description": "Influential article explaining a safer set of Bash options and practices.",
+    "section": "learn-guides",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "Wooledge's Bash wiki",
+    "url": "https://mywiki.wooledge.org",
+    "description": "Long-running wiki with the Bash Guide, Bash FAQ, and Bash Pitfalls.",
+    "section": "learn-guides",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "bash-dungeon",
+    "url": "https://github.com/wolandark/bash-dungeon",
+    "description": "Educational dungeon crawler played in the shell.",
+    "section": "learn-interactive",
+    "repo": "wolandark/bash-dungeon",
+    "stars": 397,
+    "archived": false,
+    "last_push": "2026-02-15",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "GameShell",
+    "url": "https://github.com/phyver/GameShell",
+    "description": "Game that teaches standard Unix commands through shell challenges.",
+    "section": "learn-interactive",
+    "repo": "phyver/GameShell",
+    "stars": 3397,
+    "archived": false,
+    "last_push": "2026-09-21",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "githug",
+    "url": "https://github.com/Gazler/githug",
+    "description": "Game that teaches Git workflows through interactive levels and challenges.",
+    "section": "learn-interactive",
+    "repo": "Gazler/githug",
+    "stars": 6963,
+    "archived": false,
+    "last_push": "2026-09-14",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "Learn Enough Command Line to Be Dangerous",
+    "url": "https://www.learnenough.com/command-line-tutorial/basics",
+    "description": "Hands-on tutorial series for learning command-line fundamentals.",
+    "section": "learn-interactive",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "awesome-awesomeness",
+    "url": "https://github.com/bayandin/awesome-awesomeness",
+    "description": "Broad meta-list of curated awesome lists.",
+    "section": "related",
+    "repo": "bayandin/awesome-awesomeness",
+    "stars": 33848,
+    "archived": false,
+    "last_push": "2024-06-02",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "awesome-bash",
+    "url": "https://github.com/awesome-lists/awesome-bash",
+    "description": "Curated list of Bash scripts, libraries, and learning resources.",
+    "section": "related",
+    "repo": "awesome-lists/awesome-bash",
+    "stars": 10246,
+    "archived": false,
+    "last_push": "2026-11-26",
+    "source": [
+      "alebcay",
+      "uhub"
+    ]
+  },
+  {
+    "name": "awesome-cli-apps",
+    "url": "https://github.com/agarrharr/awesome-cli-apps",
+    "description": "Curated list of command-line applications across many categories.",
+    "section": "related",
+    "repo": "agarrharr/awesome-cli-apps",
+    "stars": 20705,
+    "archived": true,
+    "last_push": "2026-10-12",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "awesome-zsh-plugins",
+    "url": "https://github.com/unixorn/awesome-zsh-plugins",
+    "description": "Comprehensive directory of Zsh frameworks, plugins, themes, and tutorials.",
+    "section": "related",
+    "repo": "unixorn/awesome-zsh-plugins",
+    "stars": 18187,
+    "archived": false,
+    "last_push": "2026-12-16",
+    "source": [
+      "alebcay",
+      "uhub"
+    ]
+  },
+  {
+    "name": "awsm.fish",
+    "url": "https://github.com/jorgebucaran/awsm.fish",
+    "description": "Curated collection of Fish prompts, plugins, and resources.",
+    "section": "related",
+    "repo": "jorgebucaran/awsm.fish",
+    "stars": 5133,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "terminals-are-sexy",
+    "url": "https://github.com/k4m4/terminals-are-sexy",
+    "description": "Curated list of terminal frameworks, plugins, and CLI resources.",
+    "section": "related",
+    "repo": "k4m4/terminals-are-sexy",
+    "stars": 13170,
+    "archived": false,
+    "last_push": "2024-07-26",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "dotdrop",
+    "url": "https://github.com/deadc0de6/dotdrop",
+    "description": "Dotfile manager that deploys one configuration to many hosts.",
+    "section": "script-dotfiles",
+    "repo": "deadc0de6/dotdrop",
+    "stars": 1966,
+    "archived": false,
+    "last_push": "2026-12-05",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "Holman dotfiles",
+    "url": "https://github.com/holman/dotfiles",
+    "description": "Influential dotfiles repo organized by topic, with a script that symlinks each topic's files into place.",
+    "section": "script-dotfiles",
+    "repo": "holman/dotfiles",
+    "stars": 7799,
+    "archived": false,
+    "last_push": "2026-12-11",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "homeshick",
+    "url": "https://github.com/andsens/homeshick",
+    "description": "Git-based dotfiles synchronizer written in Bash.",
+    "section": "script-dotfiles",
+    "repo": "andsens/homeshick",
+    "stars": 2202,
+    "archived": false,
+    "last_push": "2026-10-28",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "mackup",
+    "url": "https://github.com/lra/mackup",
+    "description": "Keeps application settings in sync across machines via your cloud storage.",
+    "section": "script-dotfiles",
+    "repo": "lra/mackup",
+    "stars": 15373,
+    "archived": false,
+    "last_push": "2026-12-03",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "Mathias Bynens dotfiles",
+    "url": "https://github.com/mathiasbynens/dotfiles",
+    "description": "Widely copied macOS dotfiles with sensible defaults and a bootstrap script.",
+    "section": "script-dotfiles",
+    "repo": "mathiasbynens/dotfiles",
+    "stars": 31527,
+    "archived": false,
+    "last_push": "2024-08-05",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "shallow-backup",
+    "url": "https://github.com/alichtman/shallow-backup",
+    "description": "Creates lightweight backups and documentation of installed packages and dotfiles.",
+    "section": "script-dotfiles",
+    "repo": "alichtman/shallow-backup",
+    "stars": 1342,
+    "archived": false,
+    "last_push": "2026-10-27",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "thoughtbot dotfiles",
+    "url": "https://github.com/thoughtbot/dotfiles",
+    "description": "Shared Vim, Zsh, Git, and tmux configuration from thoughtbot, installable with a bootstrap script.",
+    "section": "script-dotfiles",
+    "repo": "thoughtbot/dotfiles",
+    "stars": 8175,
+    "archived": false,
+    "last_push": "2026-09-03",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "vcsh",
+    "url": "https://github.com/RichiH/vcsh",
+    "description": "Version-controls home-directory configuration files using Git repositories and an init hook.",
+    "section": "script-dotfiles",
+    "repo": "RichiH/vcsh",
+    "stars": 2286,
+    "archived": false,
+    "last_push": "2025-12-29",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "yadm",
+    "url": "https://github.com/yadm-dev/yadm",
+    "description": "Git-based dotfile manager with encryption, alternates, and bootstrapping.",
+    "section": "script-dotfiles",
+    "repo": "yadm-dev/yadm",
+    "stars": 6501,
+    "archived": false,
+    "last_push": "2026-04-13",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "bash-oo-framework",
+    "url": "https://github.com/niieani/bash-oo-framework",
+    "description": "Modern object-oriented standard library and framework for Bash.",
+    "section": "script-libraries",
+    "repo": "niieani/bash-oo-framework",
+    "stars": 5616,
+    "archived": false,
+    "last_push": "2023-12-15",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "bash3boilerplate",
+    "url": "https://github.com/kvz/bash3boilerplate",
+    "description": "Template for writing safer, well-structured Bash scripts with logging and error handling.",
+    "section": "script-libraries",
+    "repo": "kvz/bash3boilerplate",
+    "stars": 2218,
+    "archived": false,
+    "last_push": "2026-10-21",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "bashly",
+    "url": "https://github.com/bashly-framework/bashly",
+    "description": "Bash CLI framework and generator for building command-line tools from YAML.",
+    "section": "script-libraries",
+    "repo": "bashly-framework/bashly",
+    "stars": 2467,
+    "archived": false,
+    "last_push": "2026-12-06",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "docopts",
+    "url": "https://github.com/docopt/docopts",
+    "description": "Shell interpreter for docopt that parses arguments from a usage description.",
+    "section": "script-libraries",
+    "repo": "docopt/docopts",
+    "stars": 519,
+    "archived": false,
+    "last_push": "2024-07-02",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "esh",
+    "url": "https://github.com/jirutka/esh",
+    "description": "Simple templating engine embedded in shell scripts that expands variables and shell blocks.",
+    "section": "script-libraries",
+    "repo": "jirutka/esh",
+    "stars": 243,
+    "archived": false,
+    "last_push": "2026-03-31",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "getoptions",
+    "url": "https://github.com/ko1nksm/getoptions",
+    "description": "Elegant option and argument parser for POSIX shell scripts.",
+    "section": "script-libraries",
+    "repo": "ko1nksm/getoptions",
+    "stars": 528,
+    "archived": false,
+    "last_push": "2024-11-18",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "mo",
+    "url": "https://github.com/tests-always-included/mo",
+    "description": "Mustache templating engine implemented in pure Bash.",
+    "section": "script-libraries",
+    "repo": "tests-always-included/mo",
+    "stars": 608,
+    "archived": false,
+    "last_push": "2026-01-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "modernish",
+    "url": "https://github.com/modernish/modernish",
+    "description": "Portable library for writing robust POSIX shell programs with a modern feature set.",
+    "section": "script-libraries",
+    "repo": "modernish/modernish",
+    "stars": 951,
+    "archived": false,
+    "last_push": "2026-11-18",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "shdoc",
+    "url": "https://github.com/reconquest/shdoc",
+    "description": "Generates Markdown documentation from structured comments in shell scripts.",
+    "section": "script-libraries",
+    "repo": "reconquest/shdoc",
+    "stars": 364,
+    "archived": false,
+    "last_push": "2026-06-02",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "shdotenv",
+    "url": "https://github.com/ko1nksm/shdotenv",
+    "description": "Loads .env files into shell scripts with support for POSIX and multiple file syntaxes.",
+    "section": "script-libraries",
+    "repo": "ko1nksm/shdotenv",
+    "stars": 325,
+    "archived": false,
+    "last_push": "2025-11-24",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "asdf",
+    "url": "https://github.com/asdf-vm/asdf",
+    "description": "Single version manager for many languages and tools through plugins.",
+    "section": "script-packages",
+    "repo": "asdf-vm/asdf",
+    "stars": 25650,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "jenv",
+    "url": "https://github.com/jenv/jenv",
+    "description": "Manages Java versions on the command line.",
+    "section": "script-packages",
+    "repo": "jenv/jenv",
+    "stars": 6676,
+    "archived": false,
+    "last_push": "2026-02-22",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "mise",
+    "url": "https://github.com/jdx/mise",
+    "description": "Dev tool, environment variable, and task manager for polyglot projects.",
+    "section": "script-packages",
+    "repo": "jdx/mise",
+    "stars": 37194,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "curated"
+    ]
+  },
+  {
+    "name": "nvm",
+    "url": "https://github.com/nvm-sh/nvm",
+    "description": "POSIX shell script for installing and switching between Node.js versions.",
+    "section": "script-packages",
+    "repo": "nvm-sh/nvm",
+    "stars": 96467,
+    "archived": false,
+    "last_push": "2026-12-12",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "nvm.fish",
+    "url": "https://github.com/jorgebucaran/nvm.fish",
+    "description": "Simple Node.js version manager written for Fish.",
+    "section": "script-packages",
+    "repo": "jorgebucaran/nvm.fish",
+    "stars": 2726,
+    "archived": false,
+    "last_push": "2026-12-07",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "pyenv",
+    "url": "https://github.com/pyenv/pyenv",
+    "description": "Manages multiple Python versions per project by shimming python and related commands.",
+    "section": "script-packages",
+    "repo": "pyenv/pyenv",
+    "stars": 45193,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "rbenv",
+    "url": "https://github.com/rbenv/rbenv",
+    "description": "Manages Ruby versions with per-project version files.",
+    "section": "script-packages",
+    "repo": "rbenv/rbenv",
+    "stars": 16757,
+    "archived": false,
+    "last_push": "2026-12-08",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "sdkman-cli",
+    "url": "https://github.com/sdkman/sdkman-cli",
+    "description": "Manages versions of SDKs such as Java, Gradle, Kotlin, and Maven through a shell CLI.",
+    "section": "script-packages",
+    "repo": "sdkman/sdkman-cli",
+    "stars": 6901,
+    "archived": false,
+    "last_push": "2026-12-17",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "tfenv",
+    "url": "https://github.com/tfutils/tfenv",
+    "description": "Terraform version manager that switches Terraform versions per project.",
+    "section": "script-packages",
+    "repo": "tfutils/tfenv",
+    "stars": 4999,
+    "archived": false,
+    "last_push": "2026-07-01",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "bash-language-server",
+    "url": "https://github.com/bash-lsp/bash-language-server",
+    "description": "Language server providing completion, diagnostics, and navigation for Bash scripts.",
+    "section": "script-testing",
+    "repo": "bash-lsp/bash-language-server",
+    "stars": 2825,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "bats",
+    "url": "https://github.com/bats-core/bats-core",
+    "description": "Bash Automated Testing System for writing and running shell tests.",
+    "section": "script-testing",
+    "repo": "bats-core/bats-core",
+    "stars": 6400,
+    "archived": false,
+    "last_push": "2026-12-17",
+    "source": [
+      "alebcay",
+      "uhub"
+    ]
+  },
+  {
+    "name": "sharness",
+    "url": "https://github.com/felipec/sharness",
+    "description": "Shell library for testing command-line tools the way Git tests itself.",
+    "section": "script-testing",
+    "repo": "felipec/sharness",
+    "stars": 395,
+    "archived": false,
+    "last_push": "2025-08-02",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "shellcheck",
+    "url": "https://github.com/koalaman/shellcheck",
+    "description": "Static analysis tool that catches bugs and portability issues in shell scripts.",
+    "section": "script-testing",
+    "repo": "koalaman/shellcheck",
+    "stars": 40494,
+    "archived": false,
+    "last_push": "2026-12-09",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "shellspec",
+    "url": "https://github.com/shellspec/shellspec",
+    "description": "Full-featured BDD testing framework for POSIX shells and Bash, Zsh, and ksh.",
+    "section": "script-testing",
+    "repo": "shellspec/shellspec",
+    "stars": 1414,
+    "archived": false,
+    "last_push": "2025-11-24",
+    "source": [
+      "alebcay",
+      "uhub"
+    ]
+  },
+  {
+    "name": "shfmt",
+    "url": "https://github.com/mvdan/sh",
+    "description": "Shell parser, formatter, and interpreter with a built-in formatter.",
+    "section": "script-testing",
+    "repo": "mvdan/sh",
+    "stars": 9284,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "shunit2",
+    "url": "https://github.com/kward/shunit2",
+    "description": "XUnit-style unit test framework for Bourne-based shell scripts.",
+    "section": "script-testing",
+    "repo": "kward/shunit2",
+    "stars": 1741,
+    "archived": false,
+    "last_push": "2026-03-15",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "elvish",
+    "url": "https://github.com/elves/elvish",
+    "description": "Expressive cross-platform shell that blends shell scripting with structured data and functions.",
+    "section": "shells-modern",
+    "repo": "elves/elvish",
+    "stars": 6402,
+    "archived": false,
+    "last_push": "2026-03-31",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "ion",
+    "url": "https://github.com/redox-os/ion",
+    "description": "Modern Rust shell with a clean syntax, rich built-ins, and structured pipelines.",
+    "section": "shells-modern",
+    "repo": "redox-os/ion",
+    "stars": 1659,
+    "archived": false,
+    "last_push": "2026-11-23",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "murex",
+    "url": "https://github.com/lmorg/murex",
+    "description": "Typed, reactive shell and scripting environment aimed at safer DevOps automation.",
+    "section": "shells-modern",
+    "repo": "lmorg/murex",
+    "stars": 1933,
+    "archived": false,
+    "last_push": "2026-11-10",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "nushell",
+    "url": "https://github.com/nushell/nushell",
+    "description": "Rust shell that treats pipelines as structured tables instead of plain text.",
+    "section": "shells-modern",
+    "repo": "nushell/nushell",
+    "stars": 41319,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "PowerShell",
+    "url": "https://github.com/PowerShell/PowerShell",
+    "description": "Cross-platform shell and scripting language built around objects and .NET.",
+    "section": "shells-modern",
+    "repo": "PowerShell/PowerShell",
+    "stars": 56593,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "xonsh",
+    "url": "https://github.com/xonsh/xonsh",
+    "description": "Python-powered shell that mixes shell commands with Python expressions.",
+    "section": "shells-modern",
+    "repo": "xonsh/xonsh",
+    "stars": 9722,
+    "archived": false,
+    "last_push": "2026-12-15",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "fish",
+    "url": "https://github.com/fish-shell/fish-shell",
+    "description": "User-friendly shell with sensible defaults, autosuggestions, and rich completions out of the box.",
+    "section": "shells-other",
+    "repo": "fish-shell/fish-shell",
+    "stars": 34681,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "tcsh",
+    "url": "https://www.tcsh.org",
+    "description": "Classic C shell with filename completion and command-line editing.",
+    "section": "shells-other",
+    "repo": "tcsh-org/tcsh",
+    "stars": 291,
+    "archived": false,
+    "last_push": "2026-11-30",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "bash",
+    "url": "https://www.gnu.org/software/bash",
+    "description": "GNU Bourne Again SHell, the ubiquitous default shell with rich scripting and POSIX heritage.",
+    "section": "shells-posix",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "mksh",
+    "url": "https://github.com/mirabilos/mksh-cvs2git",
+    "description": "MirBSD Korn shell, a compact and portable descendant of pdksh.",
+    "section": "shells-posix",
+    "repo": "mirabilos/mksh-cvs2git",
+    "stars": 247,
+    "archived": false,
+    "last_push": "2026-02-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "osh",
+    "url": "https://github.com/oils-for-unix/oils",
+    "description": "Bash-compatible shell from the Oil project that adds a modern scripting language.",
+    "section": "shells-posix",
+    "repo": "oils-for-unix/oils",
+    "stars": 3414,
+    "archived": false,
+    "last_push": "2026-11-02",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "yash",
+    "url": "https://github.com/magicant/yash",
+    "description": "POSIX-compliant shell that extends the standard with practical features for interactive use and scripting.",
+    "section": "shells-posix",
+    "repo": "magicant/yash",
+    "stars": 589,
+    "archived": false,
+    "last_push": "2026-12-13",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "zsh",
+    "url": "https://www.zsh.org",
+    "description": "Extensible shell with powerful completion, themes, and plugin ecosystems.",
+    "section": "shells-posix",
+    "repo": "zsh-users/zsh",
+    "stars": 4363,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "fff",
+    "url": "https://github.com/dylanaraps/fff",
+    "description": "Simple terminal file manager written in Bash with previews and vim-style keybindings.",
+    "section": "tools-file-managers",
+    "repo": "dylanaraps/fff",
+    "stars": 4176,
+    "archived": true,
+    "last_push": "2024-02-29",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "lf",
+    "url": "https://github.com/gokcehan/lf",
+    "description": "Terminal file manager written in Go and inspired by ranger.",
+    "section": "tools-file-managers",
+    "repo": "gokcehan/lf",
+    "stars": 9638,
+    "archived": false,
+    "last_push": "2026-12-14",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "nnn",
+    "url": "https://github.com/jarun/nnn",
+    "description": "Fast terminal file browser with disk usage analysis and desktop integration.",
+    "section": "tools-file-managers",
+    "repo": "jarun/nnn",
+    "stars": 22191,
+    "archived": false,
+    "last_push": "2026-12-12",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "ranger",
+    "url": "https://github.com/ranger/ranger",
+    "description": "Console file manager with Vim-style key bindings and previews.",
+    "section": "tools-file-managers",
+    "repo": "ranger/ranger",
+    "stars": 17484,
+    "archived": false,
+    "last_push": "2026-11-26",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "xplr",
+    "url": "https://github.com/sayanarijit/xplr",
+    "description": "Hackable, minimal TUI file explorer built for customization.",
+    "section": "tools-file-managers",
+    "repo": "sayanarijit/xplr",
+    "stars": 4868,
+    "archived": false,
+    "last_push": "2026-11-17",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "yazi",
+    "url": "https://github.com/sxyazi/yazi",
+    "description": "Blazing-fast terminal file manager with async operations and previews.",
+    "section": "tools-file-managers",
+    "repo": "sxyazi/yazi",
+    "stars": 44177,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "curated"
+    ]
+  },
+  {
+    "name": "arttime",
+    "url": "https://github.com/poetaman/arttime",
+    "description": "Terminal clock and timer blended with ASCII and text art.",
+    "section": "tools-fun",
+    "repo": "poetaman/arttime",
+    "stars": 1410,
+    "archived": false,
+    "last_push": "2026-08-18",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "bash2048",
+    "url": "https://github.com/JosefZIla/bash2048",
+    "description": "Terminal-based 2048 puzzle game written in Bash.",
+    "section": "tools-fun",
+    "repo": "JosefZIla/bash2048",
+    "stars": 914,
+    "archived": false,
+    "last_push": "2024-04-30",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "carbon-now-cli",
+    "url": "https://github.com/mixn/carbon-now-cli",
+    "description": "Generates shareable images of code from the terminal.",
+    "section": "tools-fun",
+    "repo": "mixn/carbon-now-cli",
+    "stars": 6035,
+    "archived": false,
+    "last_push": "2025-11-14",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "emojify",
+    "url": "https://github.com/mrowa44/emojify",
+    "description": "Replaces emoji codes in text with actual emoji characters.",
+    "section": "tools-fun",
+    "repo": "mrowa44/emojify",
+    "stars": 1582,
+    "archived": false,
+    "last_push": "2024-01-08",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "hollywood",
+    "url": "https://github.com/dustinkirkland/hollywood",
+    "description": "Terminal screensaver that floods the screen with movie-hacker technobabble.",
+    "section": "tools-fun",
+    "repo": "dustinkirkland/hollywood",
+    "stars": 3296,
+    "archived": false,
+    "last_push": "2026-10-29",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "hyfetch",
+    "url": "https://github.com/hykilpikonna/hyfetch",
+    "description": "Neofetch fork that displays LGBTQ+ pride flags.",
+    "section": "tools-fun",
+    "repo": "hykilpikonna/hyfetch",
+    "stars": 2180,
+    "archived": false,
+    "last_push": "2026-12-10",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "nudoku",
+    "url": "https://github.com/jubalh/nudoku",
+    "description": "Ncurses-based Sudoku game for the terminal.",
+    "section": "tools-fun",
+    "repo": "jubalh/nudoku",
+    "stars": 376,
+    "archived": false,
+    "last_push": "2026-07-08",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "pipes.sh",
+    "url": "https://github.com/pipeseroni/pipes.sh",
+    "description": "Animated pipes terminal screensaver.",
+    "section": "tools-fun",
+    "repo": "pipeseroni/pipes.sh",
+    "stars": 3066,
+    "archived": false,
+    "last_push": "2024-08-12",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "piu-piu",
+    "url": "https://github.com/vaniacer/piu-piu-SH",
+    "description": "Horizontal scrolling shooter game written in Bash with multiplayer mode.",
+    "section": "tools-fun",
+    "repo": "vaniacer/piu-piu-SH",
+    "stars": 745,
+    "archived": false,
+    "last_push": "2025-05-28",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "spark",
+    "url": "https://github.com/holman/spark",
+    "description": "Generates sparkline charts from numbers piped on the command line.",
+    "section": "tools-fun",
+    "repo": "holman/spark",
+    "stars": 6062,
+    "archived": false,
+    "last_push": "2022-05-07",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "ticker",
+    "url": "https://github.com/achannarasappa/ticker",
+    "description": "Terminal stock and crypto ticker with live prices and position tracking.",
+    "section": "tools-fun",
+    "repo": "achannarasappa/ticker",
+    "stars": 6286,
+    "archived": false,
+    "last_push": "2026-06-28",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "tty-solitaire",
+    "url": "https://github.com/mpereira/tty-solitaire",
+    "description": "Terminal solitaire card game.",
+    "section": "tools-fun",
+    "repo": "mpereira/tty-solitaire",
+    "stars": 363,
+    "archived": false,
+    "last_push": "2025-05-03",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "fzf",
+    "url": "https://github.com/junegunn/fzf",
+    "description": "Interactive general-purpose fuzzy finder for any list or pipeline.",
+    "section": "tools-fuzzy",
+    "repo": "junegunn/fzf",
+    "stars": 84957,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "fzf.fish",
+    "url": "https://github.com/PatrickF1/fzf.fish",
+    "description": "Fish plugin that adds fzf-powered search for files, Git branches, directories, and more.",
+    "section": "tools-fuzzy",
+    "repo": "PatrickF1/fzf.fish",
+    "stars": 2723,
+    "archived": false,
+    "last_push": "2026-06-18",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "percol",
+    "url": "https://github.com/mooz/percol",
+    "description": "Adds interactive filtering to Unix pipes with a Python implementation.",
+    "section": "tools-fuzzy",
+    "repo": "mooz/percol",
+    "stars": 3317,
+    "archived": false,
+    "last_push": "2023-12-30",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "forgit",
+    "url": "https://github.com/wfxr/forgit",
+    "description": "Interactive Git commands powered by fzf for status, diff, log, stash, and more.",
+    "section": "tools-git",
+    "repo": "wfxr/forgit",
+    "stars": 5102,
+    "archived": false,
+    "last_push": "2026-12-02",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "gibo",
+    "url": "https://github.com/simonwhitaker/gibo",
+    "description": "Command-line tool for fetching and managing .gitignore boilerplate files.",
+    "section": "tools-git",
+    "repo": "simonwhitaker/gibo",
+    "stars": 2087,
+    "archived": false,
+    "last_push": "2026-10-23",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "git-extras",
+    "url": "https://github.com/tj/git-extras",
+    "description": "Collection of Git subcommands for repository summaries, changelogs, REPL use, and other workflows.",
+    "section": "tools-git",
+    "repo": "tj/git-extras",
+    "stars": 18131,
+    "archived": false,
+    "last_push": "2026-12-17",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "git-fuzzy",
+    "url": "https://github.com/bigH/git-fuzzy",
+    "description": "Interactive Git client that uses fzf to browse branches, commits, and files.",
+    "section": "tools-git",
+    "repo": "bigH/git-fuzzy",
+    "stars": 2433,
+    "archived": false,
+    "last_push": "2026-06-19",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "git-open",
+    "url": "https://github.com/paulirish/git-open",
+    "description": "Opens the current repository page in the browser with a single command.",
+    "section": "tools-git",
+    "repo": "paulirish/git-open",
+    "stars": 3467,
+    "archived": false,
+    "last_push": "2026-05-25",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "git-quick-stats",
+    "url": "https://github.com/git-quick-stats/git-quick-stats",
+    "description": "Reports Git repository statistics such as commit frequency, authors, and branch details.",
+    "section": "tools-git",
+    "repo": "git-quick-stats/git-quick-stats",
+    "stars": 7017,
+    "archived": false,
+    "last_push": "2026-04-18",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "git-secrets",
+    "url": "https://github.com/awslabs/git-secrets",
+    "description": "Scans changes and prevents committing secrets and credentials into Git repositories.",
+    "section": "tools-git",
+    "repo": "awslabs/git-secrets",
+    "stars": 13466,
+    "archived": false,
+    "last_push": "2025-09-17",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "gita",
+    "url": "https://github.com/nosarthur/gita",
+    "description": "Command-line tool for managing multiple Git repositories at once.",
+    "section": "tools-git",
+    "repo": "nosarthur/gita",
+    "stars": 1977,
+    "archived": false,
+    "last_push": "2026-10-21",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "gitmux",
+    "url": "https://github.com/arl/gitmux",
+    "description": "Displays Git status and branch information in the tmux status bar.",
+    "section": "tools-git",
+    "repo": "arl/gitmux",
+    "stars": 802,
+    "archived": false,
+    "last_push": "2026-11-08",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "lazygit",
+    "url": "https://github.com/jesseduffield/lazygit",
+    "description": "Terminal UI for staging, committing, and navigating Git repositories.",
+    "section": "tools-git",
+    "repo": "jesseduffield/lazygit",
+    "stars": 84529,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "curated"
+    ]
+  },
+  {
+    "name": "overcommit",
+    "url": "https://github.com/sds/overcommit",
+    "description": "Configurable Git hook manager with many built-in linters and checks.",
+    "section": "tools-git",
+    "repo": "sds/overcommit",
+    "stars": 4004,
+    "archived": false,
+    "last_push": "2026-11-11",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "pre-commit",
+    "url": "https://github.com/pre-commit/pre-commit",
+    "description": "Framework for managing multi-language pre-commit hooks.",
+    "section": "tools-git",
+    "repo": "pre-commit/pre-commit",
+    "stars": 15741,
+    "archived": false,
+    "last_push": "2026-12-11",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "atuin",
+    "url": "https://github.com/atuinsh/atuin",
+    "description": "Searchable, synced shell history with powerful full-text search.",
+    "section": "tools-history",
+    "repo": "atuinsh/atuin",
+    "stars": 33033,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "curated"
+    ]
+  },
+  {
+    "name": "bashhub",
+    "url": "https://github.com/rcaloras/bashhub-client",
+    "description": "Cloud-backed, searchable Bash history client.",
+    "section": "tools-history",
+    "repo": "rcaloras/bashhub-client",
+    "stars": 1310,
+    "archived": false,
+    "last_push": "2026-10-26",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "hstr",
+    "url": "https://github.com/dvorka/hstr",
+    "description": "Interactive Bash history suggestion box with search and management.",
+    "section": "tools-history",
+    "repo": "dvorka/hstr",
+    "stars": 4475,
+    "archived": false,
+    "last_push": "2026-11-26",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "mcfly",
+    "url": "https://github.com/cantino/mcfly",
+    "description": "Context-aware shell history search that understands commands and directories.",
+    "section": "tools-history",
+    "repo": "cantino/mcfly",
+    "stars": 7846,
+    "archived": false,
+    "last_push": "2026-12-10",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "atop",
+    "url": "https://www.atoptool.nl",
+    "description": "Full-screen ASCII performance monitor reporting all process activity.",
+    "section": "tools-monitoring",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "btop",
+    "url": "https://github.com/aristocratos/btop",
+    "description": "Modern resource monitor with rich visuals for CPU, memory, disk, and network.",
+    "section": "tools-monitoring",
+    "repo": "aristocratos/btop",
+    "stars": 35778,
+    "archived": false,
+    "last_push": "2026-12-16",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "glances",
+    "url": "https://github.com/nicolargo/glances",
+    "description": "Cross-platform system monitoring tool with a curses interface and client-server mode.",
+    "section": "tools-monitoring",
+    "repo": "nicolargo/glances",
+    "stars": 34116,
+    "archived": false,
+    "last_push": "2026-12-17",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "goaccess",
+    "url": "https://github.com/allinurl/goaccess",
+    "description": "Real-time web log analyzer and interactive terminal report viewer.",
+    "section": "tools-monitoring",
+    "repo": "allinurl/goaccess",
+    "stars": 21218,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "htop",
+    "url": "https://github.com/htop-dev/htop",
+    "description": "Interactive process viewer and top replacement with color and scrolling.",
+    "section": "tools-monitoring",
+    "repo": "htop-dev/htop",
+    "stars": 8521,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "ncdu",
+    "url": "https://dev.yorhel.nl/ncdu",
+    "description": "Ncurses disk usage analyzer for finding large files and directories.",
+    "section": "tools-monitoring",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "neofetch",
+    "url": "https://github.com/dylanaraps/neofetch",
+    "description": "Classic Bash system information tool that prints system details beside the distribution logo.",
+    "section": "tools-monitoring",
+    "repo": "dylanaraps/neofetch",
+    "stars": 23596,
+    "archived": true,
+    "last_push": "2024-07-19",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "perf-tools",
+    "url": "https://github.com/brendangregg/perf-tools",
+    "description": "Collection of shell scripts for Linux performance analysis built on perf_events and ftrace.",
+    "section": "tools-monitoring",
+    "repo": "brendangregg/perf-tools",
+    "stars": 10494,
+    "archived": false,
+    "last_push": "2023-11-22",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "powertop",
+    "url": "https://github.com/fenrus75/powertop",
+    "description": "Battery and power usage analyzer with tuning recommendations.",
+    "section": "tools-monitoring",
+    "repo": "fenrus75/powertop",
+    "stars": 1366,
+    "archived": false,
+    "last_push": "2026-12-03",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "progress",
+    "url": "https://github.com/Xfennec/progress",
+    "description": "Shows progress for running coreutils commands such as cp, rm, and dd.",
+    "section": "tools-monitoring",
+    "repo": "Xfennec/progress",
+    "stars": 8854,
+    "archived": false,
+    "last_push": "2024-11-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "Beets",
+    "url": "https://github.com/beetbox/beets",
+    "description": "Music library manager and tagger that organizes collections with MusicBrainz metadata.",
+    "section": "tools-multimedia",
+    "repo": "beetbox/beets",
+    "stars": 16096,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "cmus",
+    "url": "https://github.com/cmus/cmus",
+    "description": "Cross-platform console audio player with a fast, keyboard-driven interface.",
+    "section": "tools-multimedia",
+    "repo": "cmus/cmus",
+    "stars": 6316,
+    "archived": false,
+    "last_push": "2026-12-14",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "editly",
+    "url": "https://github.com/mifi/editly",
+    "description": "Programmatic command-line video editor with declarative JSON timelines.",
+    "section": "tools-multimedia",
+    "repo": "mifi/editly",
+    "stars": 5682,
+    "archived": false,
+    "last_push": "2025-05-12",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "imgp",
+    "url": "https://github.com/jarun/imgp",
+    "description": "Blazing-fast batch image resizer and rotator.",
+    "section": "tools-multimedia",
+    "repo": "jarun/imgp",
+    "stars": 1095,
+    "archived": false,
+    "last_push": "2026-11-17",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "mpv",
+    "url": "https://github.com/mpv-player/mpv",
+    "description": "Cross-platform media player with extensive format support and scripting options.",
+    "section": "tools-multimedia",
+    "repo": "mpv-player/mpv",
+    "stars": 38670,
+    "archived": false,
+    "last_push": "2026-12-16",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "sejda",
+    "url": "https://github.com/torakiki/sejda",
+    "description": "Command-line PDF manipulation for splitting, merging, rotating, and extracting text.",
+    "section": "tools-multimedia",
+    "repo": "torakiki/sejda",
+    "stars": 554,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "yt-dlp",
+    "url": "https://github.com/yt-dlp/yt-dlp",
+    "description": "Feature-rich fork of youtube-dl for downloading video and audio from many sites.",
+    "section": "tools-multimedia",
+    "repo": "yt-dlp/yt-dlp",
+    "stars": 216666,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": ".tmux",
+    "url": "https://github.com/gpakosz/.tmux",
+    "description": "Self-contained, pretty tmux configuration with sensible defaults and powerline-style theming.",
+    "section": "tools-multiplexers",
+    "repo": "gpakosz/.tmux",
+    "stars": 25500,
+    "archived": false,
+    "last_push": "2026-10-21",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "byobu",
+    "url": "https://github.com/dustinkirkland/byobu",
+    "description": "Text-based window manager and shell multiplexer with integrated status bars.",
+    "section": "tools-multiplexers",
+    "repo": "dustinkirkland/byobu",
+    "stars": 1763,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay",
+      "uhub"
+    ]
+  },
+  {
+    "name": "screen",
+    "url": "https://www.gnu.org/software/screen",
+    "description": "GNU terminal multiplexer and session manager.",
+    "section": "tools-multiplexers",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "tmux",
+    "url": "https://github.com/tmux/tmux",
+    "description": "Terminal multiplexer for persistent sessions, windows, and panes.",
+    "section": "tools-multiplexers",
+    "repo": "tmux/tmux",
+    "stars": 50973,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "tmux-continuum",
+    "url": "https://github.com/tmux-plugins/tmux-continuum",
+    "description": "Continuously saves tmux environments and restores them automatically when tmux starts.",
+    "section": "tools-multiplexers",
+    "repo": "tmux-plugins/tmux-continuum",
+    "stars": 4122,
+    "archived": false,
+    "last_push": "2024-08-02",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "tmux-resurrect",
+    "url": "https://github.com/tmux-plugins/tmux-resurrect",
+    "description": "Saves and restores tmux sessions, windows, and panes across restarts.",
+    "section": "tools-multiplexers",
+    "repo": "tmux-plugins/tmux-resurrect",
+    "stars": 13177,
+    "archived": false,
+    "last_push": "2024-08-13",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "tmux-sensible",
+    "url": "https://github.com/tmux-plugins/tmux-sensible",
+    "description": "Basic tmux settings that most users can agree on.",
+    "section": "tools-multiplexers",
+    "repo": "tmux-plugins/tmux-sensible",
+    "stars": 2237,
+    "archived": false,
+    "last_push": "2024-04-16",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "tmux-xpanes",
+    "url": "https://github.com/greymd/tmux-xpanes",
+    "description": "Creates tmux panes from command output so commands can run in parallel.",
+    "section": "tools-multiplexers",
+    "repo": "greymd/tmux-xpanes",
+    "stars": 2115,
+    "archived": false,
+    "last_push": "2026-05-05",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "tpm",
+    "url": "https://github.com/tmux-plugins/tpm",
+    "description": "Plugin manager for tmux that installs and updates plugins listed in .tmux.conf.",
+    "section": "tools-multiplexers",
+    "repo": "tmux-plugins/tpm",
+    "stars": 15237,
+    "archived": false,
+    "last_push": "2026-05-17",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "zellij",
+    "url": "https://github.com/zellij-org/zellij",
+    "description": "Terminal workspace with layouts, panes, and session management.",
+    "section": "tools-multiplexers",
+    "repo": "zellij-org/zellij",
+    "stars": 36709,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "curated"
+    ]
+  },
+  {
+    "name": "autojump",
+    "url": "https://github.com/wting/autojump",
+    "description": "Directory-jumping tool that builds a database of frequently used paths.",
+    "section": "tools-navigation",
+    "repo": "wting/autojump",
+    "stars": 16974,
+    "archived": false,
+    "last_push": "2025-02-27",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "bashmarks",
+    "url": "https://github.com/huyng/bashmarks",
+    "description": "Directory bookmarks for Bash with short commands to save and jump to locations.",
+    "section": "tools-navigation",
+    "repo": "huyng/bashmarks",
+    "stars": 1974,
+    "archived": false,
+    "last_push": "2026-10-06",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "broot",
+    "url": "https://github.com/Canop/broot",
+    "description": "Interactive directory tree explorer with fuzzy search and preview.",
+    "section": "tools-navigation",
+    "repo": "Canop/broot",
+    "stars": 13290,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "enhancd",
+    "url": "https://github.com/babarot/enhancd",
+    "description": "Next-generation cd command that lets you filter recent directories interactively.",
+    "section": "tools-navigation",
+    "repo": "babarot/enhancd",
+    "stars": 2732,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "jump",
+    "url": "https://github.com/gsamokovarov/jump",
+    "description": "Shell-integrated directory jumper that learns navigation habits.",
+    "section": "tools-navigation",
+    "repo": "gsamokovarov/jump",
+    "stars": 1955,
+    "archived": false,
+    "last_push": "2026-12-08",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "tere",
+    "url": "https://github.com/mgunyho/tere",
+    "description": "Interactive terminal file navigator designed as a faster cd-plus-ls.",
+    "section": "tools-navigation",
+    "repo": "mgunyho/tere",
+    "stars": 1808,
+    "archived": false,
+    "last_push": "2026-10-17",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "z",
+    "url": "https://github.com/rupa/z",
+    "description": "Classic directory-jumping script that ranks visited paths by frequency and recency.",
+    "section": "tools-navigation",
+    "repo": "rupa/z",
+    "stars": 17077,
+    "archived": false,
+    "last_push": "2024-06-19",
+    "source": [
+      "alebcay",
+      "uhub"
+    ]
+  },
+  {
+    "name": "z.lua",
+    "url": "https://github.com/skywind3000/z.lua",
+    "description": "Lua implementation of fast frecency-based directory jumping for many shells.",
+    "section": "tools-navigation",
+    "repo": "skywind3000/z.lua",
+    "stars": 3150,
+    "archived": false,
+    "last_push": "2026-10-28",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "zoxide",
+    "url": "https://github.com/ajeetdsouza/zoxide",
+    "description": "Fast cd replacement that learns your habits and jumps to frecency-ranked directories.",
+    "section": "tools-navigation",
+    "repo": "ajeetdsouza/zoxide",
+    "stars": 41121,
+    "archived": false,
+    "last_push": "2026-12-03",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "zsh-z",
+    "url": "https://github.com/agkozak/zsh-z",
+    "description": "Native Zsh port of z that jumps to frequently visited directories with completion support.",
+    "section": "tools-navigation",
+    "repo": "agkozak/zsh-z",
+    "stars": 2478,
+    "archived": false,
+    "last_push": "2026-10-02",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "acme.sh",
+    "url": "https://github.com/acmesh-official/acme.sh",
+    "description": "Pure shell ACME client for issuing and renewing SSL/TLS certificates.",
+    "section": "tools-networking",
+    "repo": "acmesh-official/acme.sh",
+    "stars": 48067,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "aria2",
+    "url": "https://github.com/aria2/aria2",
+    "description": "Lightweight multi-protocol download utility supporting HTTP, FTP, and BitTorrent.",
+    "section": "tools-networking",
+    "repo": "aria2/aria2",
+    "stars": 43851,
+    "archived": false,
+    "last_push": "2026-06-25",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "bmon",
+    "url": "https://github.com/Jafaral/bmon",
+    "description": "Real-time network bandwidth monitor and rate estimator.",
+    "section": "tools-networking",
+    "repo": "Jafaral/bmon",
+    "stars": 1406,
+    "archived": false,
+    "last_push": "2026-09-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "httpie",
+    "url": "https://github.com/httpie/cli",
+    "description": "User-friendly command-line HTTP client with JSON support and syntax highlighting.",
+    "section": "tools-networking",
+    "repo": "httpie/cli",
+    "stars": 38763,
+    "archived": false,
+    "last_push": "2024-12-17",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "HTTPLab",
+    "url": "https://github.com/qustavo/httplab",
+    "description": "Interactive web server for inspecting HTTP requests and forging responses.",
+    "section": "tools-networking",
+    "repo": "qustavo/httplab",
+    "stars": 4139,
+    "archived": false,
+    "last_push": "2024-02-05",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "mtr",
+    "url": "https://github.com/traviscross/mtr",
+    "description": "Network diagnostic tool combining traceroute and ping into one display.",
+    "section": "tools-networking",
+    "repo": "traviscross/mtr",
+    "stars": 3410,
+    "archived": false,
+    "last_push": "2026-12-17",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "prettyping",
+    "url": "https://github.com/denilsonsa/prettyping",
+    "description": "Wrapper around ping that produces compact, colorful, easier-to-read output.",
+    "section": "tools-networking",
+    "repo": "denilsonsa/prettyping",
+    "stars": 1288,
+    "archived": false,
+    "last_push": "2025-06-01",
+    "source": [
+      "uhub",
+      "alebcay"
+    ]
+  },
+  {
+    "name": "resty",
+    "url": "https://github.com/micha/resty",
+    "description": "Command-line REST client built for pipelines in Bash and Zsh.",
+    "section": "tools-networking",
+    "repo": "micha/resty",
+    "stars": 2649,
+    "archived": false,
+    "last_push": "2023-02-17",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "shell2http",
+    "url": "https://github.com/msoap/shell2http",
+    "description": "HTTP server that exposes shell commands as endpoints for prototyping and remote control.",
+    "section": "tools-networking",
+    "repo": "msoap/shell2http",
+    "stars": 1520,
+    "archived": false,
+    "last_push": "2026-11-26",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "testssl.sh",
+    "url": "https://github.com/testssl/testssl.sh",
+    "description": "Shell script that tests a server's SSL/TLS support, cipher suites, and known vulnerabilities.",
+    "section": "tools-networking",
+    "repo": "testssl/testssl.sh",
+    "stars": 9343,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "wttr.in",
+    "url": "https://github.com/chubin/wttr.in",
+    "description": "Terminal weather report service usable with a simple curl command.",
+    "section": "tools-networking",
+    "repo": "chubin/wttr.in",
+    "stars": 30902,
+    "archived": false,
+    "last_push": "2026-11-24",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "xh",
+    "url": "https://github.com/ducaale/xh",
+    "description": "Fast and friendly HTTP client inspired by HTTPie.",
+    "section": "tools-networking",
+    "repo": "ducaale/xh",
+    "stars": 8323,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "bat",
+    "url": "https://github.com/sharkdp/bat",
+    "description": "Cat clone with syntax highlighting, line numbers, and Git integration.",
+    "section": "tools-pagers",
+    "repo": "sharkdp/bat",
+    "stars": 61869,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "delta",
+    "url": "https://github.com/dandavison/delta",
+    "description": "Syntax-highlighting pager for Git diffs, grep output, and blame views.",
+    "section": "tools-pagers",
+    "repo": "dandavison/delta",
+    "stars": 33092,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "curated"
+    ]
+  },
+  {
+    "name": "glow",
+    "url": "https://github.com/charmbracelet/glow",
+    "description": "Markdown reader that renders documents with styling in the terminal.",
+    "section": "tools-pagers",
+    "repo": "charmbracelet/glow",
+    "stars": 28463,
+    "archived": false,
+    "last_push": "2026-12-06",
+    "source": [
+      "curated"
+    ]
+  },
+  {
+    "name": "lnav",
+    "url": "https://github.com/tstack/lnav",
+    "description": "Advanced log file viewer with navigation, filtering, and SQL queries.",
+    "section": "tools-pagers",
+    "repo": "tstack/lnav",
+    "stars": 10858,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "lsix",
+    "url": "https://github.com/hackerb9/lsix",
+    "description": "Lists image files in the terminal as thumbnails using sixel graphics.",
+    "section": "tools-pagers",
+    "repo": "hackerb9/lsix",
+    "stars": 4173,
+    "archived": false,
+    "last_push": "2024-06-20",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "rfc",
+    "url": "https://github.com/bfontaine/rfc",
+    "description": "Reads RFC documents directly in the terminal.",
+    "section": "tools-pagers",
+    "repo": "bfontaine/rfc",
+    "stars": 250,
+    "archived": false,
+    "last_push": "2026-08-04",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "autoenv",
+    "url": "https://github.com/hyperupcall/autoenv",
+    "description": "Automatically loads or unloads environment variables when entering or leaving directories.",
+    "section": "tools-productivity",
+    "repo": "hyperupcall/autoenv",
+    "stars": 6063,
+    "archived": false,
+    "last_push": "2025-11-20",
+    "source": [
+      "alebcay",
+      "uhub"
+    ]
+  },
+  {
+    "name": "Bash-Snippets",
+    "url": "https://github.com/alexanderepstein/Bash-Snippets",
+    "description": "Collection of small Bash utilities for tasks such as weather, currency conversion, and crypto prices.",
+    "section": "tools-productivity",
+    "repo": "alexanderepstein/Bash-Snippets",
+    "stars": 9954,
+    "archived": false,
+    "last_push": "2024-05-04",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "browsh",
+    "url": "https://github.com/browsh-org/browsh",
+    "description": "Text-based browser that renders modern web pages in the terminal.",
+    "section": "tools-productivity",
+    "repo": "browsh-org/browsh",
+    "stars": 19148,
+    "archived": false,
+    "last_push": "2026-12-10",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "Buku",
+    "url": "https://github.com/jarun/buku",
+    "description": "Bookmark manager for the command line with tagging, search, and database storage.",
+    "section": "tools-productivity",
+    "repo": "jarun/buku",
+    "stars": 7269,
+    "archived": false,
+    "last_push": "2026-12-12",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "cloc",
+    "url": "https://github.com/AlDanial/cloc",
+    "description": "Counts lines of code across many languages and reports per-language totals.",
+    "section": "tools-productivity",
+    "repo": "AlDanial/cloc",
+    "stars": 23723,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "ddgr",
+    "url": "https://github.com/jarun/ddgr",
+    "description": "DuckDuckGo search client for the terminal that can open results interactively.",
+    "section": "tools-productivity",
+    "repo": "jarun/ddgr",
+    "stars": 3590,
+    "archived": false,
+    "last_push": "2026-12-08",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "demo-magic",
+    "url": "https://github.com/paxtonhare/demo-magic",
+    "description": "Simulates shell typing so you can write repeatable, self-contained terminal demos.",
+    "section": "tools-productivity",
+    "repo": "paxtonhare/demo-magic",
+    "stars": 1906,
+    "archived": false,
+    "last_push": "2026-09-17",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "direnv",
+    "url": "https://github.com/direnv/direnv",
+    "description": "Loads per-directory environment variables automatically when you change directories.",
+    "section": "tools-productivity",
+    "repo": "direnv/direnv",
+    "stars": 15618,
+    "archived": false,
+    "last_push": "2026-12-14",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "dnote",
+    "url": "https://github.com/dnote/dnote",
+    "description": "Command-line notebook with sync, a web interface, and structured notes.",
+    "section": "tools-productivity",
+    "repo": "dnote/dnote",
+    "stars": 3109,
+    "archived": false,
+    "last_push": "2026-12-05",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "dstask",
+    "url": "https://github.com/naggie/dstask",
+    "description": "Single-binary todo manager with Git-backed sync and Markdown notes per task.",
+    "section": "tools-productivity",
+    "repo": "naggie/dstask",
+    "stars": 1230,
+    "archived": false,
+    "last_push": "2026-12-14",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "eza",
+    "url": "https://github.com/eza-community/eza",
+    "description": "Modern ls replacement with color, icons, tree view, and Git awareness.",
+    "section": "tools-productivity",
+    "repo": "eza-community/eza",
+    "stars": 24307,
+    "archived": false,
+    "last_push": "2026-08-06",
+    "source": [
+      "curated"
+    ]
+  },
+  {
+    "name": "gcalcli",
+    "url": "https://github.com/insanum/gcalcli",
+    "description": "Command-line client for Google Calendar with agenda and event management.",
+    "section": "tools-productivity",
+    "repo": "insanum/gcalcli",
+    "stars": 3793,
+    "archived": false,
+    "last_push": "2025-10-25",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "hyperfine",
+    "url": "https://github.com/sharkdp/hyperfine",
+    "description": "Command-line benchmarking tool for timing commands accurately.",
+    "section": "tools-productivity",
+    "repo": "sharkdp/hyperfine",
+    "stars": 29521,
+    "archived": false,
+    "last_push": "2026-11-01",
+    "source": [
+      "curated"
+    ]
+  },
+  {
+    "name": "jrnl",
+    "url": "https://github.com/jrnl-org/jrnl",
+    "description": "Plain-text journaling tool with tagging and search from the command line.",
+    "section": "tools-productivity",
+    "repo": "jrnl-org/jrnl",
+    "stars": 7383,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "just",
+    "url": "https://github.com/casey/just",
+    "description": "Command runner that stores project tasks in a justfile with Makefile-like syntax.",
+    "section": "tools-productivity",
+    "repo": "casey/just",
+    "stars": 37140,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "ledger",
+    "url": "https://github.com/ledger/ledger",
+    "description": "Double-entry accounting system driven by plain-text transaction files.",
+    "section": "tools-productivity",
+    "repo": "ledger/ledger",
+    "stars": 6089,
+    "archived": false,
+    "last_push": "2026-12-02",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "lsd",
+    "url": "https://github.com/lsd-rs/lsd",
+    "description": "Modern ls replacement with colors, icons, tree view, and extra formatting.",
+    "section": "tools-productivity",
+    "repo": "lsd-rs/lsd",
+    "stars": 16403,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "marker",
+    "url": "https://github.com/pindexis/marker",
+    "description": "Bookmarks shell commands and makes them easy to recall and reuse.",
+    "section": "tools-productivity",
+    "repo": "pindexis/marker",
+    "stars": 2101,
+    "archived": false,
+    "last_push": "2024-04-06",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "nb",
+    "url": "https://github.com/xwmx/nb",
+    "description": "Command-line and local web notes app with tagging, links, search, and Git sync in a single shell script.",
+    "section": "tools-productivity",
+    "repo": "xwmx/nb",
+    "stars": 8509,
+    "archived": false,
+    "last_push": "2026-12-17",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "parallel",
+    "url": "https://www.gnu.org/software/parallel",
+    "description": "GNU tool for executing shell command lines in parallel from standard input.",
+    "section": "tools-productivity",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "pass",
+    "url": "https://www.passwordstore.org",
+    "description": "GPG-encrypted password store with Git integration and simple shell commands.",
+    "section": "tools-productivity",
+    "repo": "zx2c4/password-store",
+    "stars": 765,
+    "archived": false,
+    "last_push": "2026-10-27",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "pathpicker",
+    "url": "https://github.com/meta/PathPicker",
+    "description": "Parses file paths from command output and lets you select them for editing or commands.",
+    "section": "tools-productivity",
+    "repo": "meta/PathPicker",
+    "stars": 5240,
+    "archived": false,
+    "last_push": "2024-09-05",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "taskbook",
+    "url": "https://github.com/klaudiosinani/taskbook",
+    "description": "Task, board, and note manager that lives in the terminal.",
+    "section": "tools-productivity",
+    "repo": "klaudiosinani/taskbook",
+    "stars": 9353,
+    "archived": false,
+    "last_push": "2025-11-03",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "taskwarrior",
+    "url": "https://github.com/GothenburgBitFactory/taskwarrior",
+    "description": "Full-featured command-line todo manager with priorities, reports, and sync.",
+    "section": "tools-productivity",
+    "repo": "GothenburgBitFactory/taskwarrior",
+    "stars": 6211,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "thefuck",
+    "url": "https://github.com/nvbn/thefuck",
+    "description": "Corrects common command-line mistakes by suggesting and applying fixed commands.",
+    "section": "tools-productivity",
+    "repo": "nvbn/thefuck",
+    "stars": 98286,
+    "archived": false,
+    "last_push": "2024-07-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "todo.txt-cli",
+    "url": "https://github.com/todotxt/todo.txt-cli",
+    "description": "Shell script for creating and managing todo.txt lists from the command line.",
+    "section": "tools-productivity",
+    "repo": "todotxt/todo.txt-cli",
+    "stars": 6206,
+    "archived": false,
+    "last_push": "2026-12-10",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "try",
+    "url": "https://github.com/binpash/try",
+    "description": "Runs a command in a temporary overlay filesystem so changes can be inspected before touching the live system.",
+    "section": "tools-productivity",
+    "repo": "binpash/try",
+    "stars": 5517,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "uhub"
+    ]
+  },
+  {
+    "name": "xxh",
+    "url": "https://github.com/xxh/xxh",
+    "description": "Brings your preferred shell environment to remote machines over SSH.",
+    "section": "tools-productivity",
+    "repo": "xxh/xxh",
+    "stars": 6144,
+    "archived": false,
+    "last_push": "2026-12-15",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "ag",
+    "url": "https://github.com/ggreer/the_silver_searcher",
+    "description": "Fast code-aware text search across directory trees, inspired by ack.",
+    "section": "tools-search",
+    "repo": "ggreer/the_silver_searcher",
+    "stars": 27130,
+    "archived": false,
+    "last_push": "2026-12-16",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "fd",
+    "url": "https://github.com/sharkdp/fd",
+    "description": "Simple, fast find replacement with sensible defaults and parallel execution.",
+    "section": "tools-search",
+    "repo": "sharkdp/fd",
+    "stars": 45440,
+    "archived": false,
+    "last_push": "2026-12-13",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "fselect",
+    "url": "https://github.com/jhspetersson/fselect",
+    "description": "Find files using SQL-like queries from the command line.",
+    "section": "tools-search",
+    "repo": "jhspetersson/fselect",
+    "stars": 4488,
+    "archived": false,
+    "last_push": "2026-12-10",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "ripgrep",
+    "url": "https://github.com/BurntSushi/ripgrep",
+    "description": "Extremely fast recursive regex search tool that respects gitignore by default.",
+    "section": "tools-search",
+    "repo": "BurntSushi/ripgrep",
+    "stars": 71133,
+    "archived": false,
+    "last_push": "2026-11-24",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "dasel",
+    "url": "https://github.com/TomWright/dasel",
+    "description": "Queries and modifies JSON, YAML, TOML, and XML with a single selector syntax.",
+    "section": "tools-text-data",
+    "repo": "TomWright/dasel",
+    "stars": 8186,
+    "archived": false,
+    "last_push": "2026-12-14",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "fx",
+    "url": "https://github.com/antonmedv/fx",
+    "description": "Command-line JSON viewer and processor that supports JavaScript expressions.",
+    "section": "tools-text-data",
+    "repo": "antonmedv/fx",
+    "stars": 20750,
+    "archived": false,
+    "last_push": "2026-12-06",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "jc",
+    "url": "https://github.com/kellyjonbrazil/jc",
+    "description": "Converts common command output and file formats into JSON or YAML.",
+    "section": "tools-text-data",
+    "repo": "kellyjonbrazil/jc",
+    "stars": 8724,
+    "archived": false,
+    "last_push": "2026-12-16",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "jo",
+    "url": "https://github.com/jpmens/jo",
+    "description": "Creates JSON objects and arrays from command-line arguments.",
+    "section": "tools-text-data",
+    "repo": "jpmens/jo",
+    "stars": 4872,
+    "archived": false,
+    "last_push": "2026-12-12",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "jq",
+    "url": "https://github.com/jqlang/jq",
+    "description": "Command-line JSON processor for slicing, filtering, and transforming data.",
+    "section": "tools-text-data",
+    "repo": "jqlang/jq",
+    "stars": 36616,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "repren",
+    "url": "https://github.com/jlevy/repren",
+    "description": "Search-and-replace and file-renaming utility for multi-file refactors.",
+    "section": "tools-text-data",
+    "repo": "jlevy/repren",
+    "stars": 375,
+    "archived": false,
+    "last_push": "2026-08-26",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "usql",
+    "url": "https://github.com/xo/usql",
+    "description": "Universal command-line interface for SQL databases with completion and highlighting.",
+    "section": "tools-text-data",
+    "repo": "xo/usql",
+    "stars": 10212,
+    "archived": false,
+    "last_push": "2026-12-18",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "visidata",
+    "url": "https://github.com/saulpw/visidata",
+    "description": "Terminal spreadsheet multitool for exploring and editing tabular data.",
+    "section": "tools-text-data",
+    "repo": "saulpw/visidata",
+    "stars": 9540,
+    "archived": false,
+    "last_push": "2026-12-14",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "xidel",
+    "url": "https://github.com/benibela/xidel",
+    "description": "Command-line tool for querying HTML, XML, and JSON with XPath and XQuery.",
+    "section": "tools-text-data",
+    "repo": "benibela/xidel",
+    "stars": 854,
+    "archived": false,
+    "last_push": "2025-02-22",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "xmlstarlet",
+    "url": "https://xmlstar.sourceforge.net",
+    "description": "Classic command-line XML formatting, filtering, and manipulation toolkit.",
+    "section": "tools-text-data",
+    "repo": null,
+    "stars": null,
+    "archived": false,
+    "last_push": null,
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "xsv",
+    "url": "https://github.com/BurntSushi/xsv",
+    "description": "Fast CSV toolkit for indexing, querying, and transforming CSV files.",
+    "section": "tools-text-data",
+    "repo": "BurntSushi/xsv",
+    "stars": 10825,
+    "archived": true,
+    "last_push": "2025-04-24",
+    "source": [
+      "alebcay"
+    ]
+  },
+  {
+    "name": "yq",
+    "url": "https://github.com/mikefarah/yq",
+    "description": "Portable YAML processor and query tool for the command line.",
+    "section": "tools-text-data",
+    "repo": "mikefarah/yq",
+    "stars": 16482,
+    "archived": false,
+    "last_push": "2026-12-19",
+    "source": [
+      "alebcay"
+    ]
+  }
+]

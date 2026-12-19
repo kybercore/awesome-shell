@@ -1,0 +1,82 @@
+{
+  "groups": [
+    {
+      "id": "shells",
+      "title": "Shells",
+      "intro": "Command-line shells to live in, from POSIX workhorses to structured-data newcomers.",
+      "sections": [
+        { "id": "shells-posix", "title": "POSIX-Compatible Shells", "intro": "Traditional shells that speak POSIX sh and its extensions." },
+        { "id": "shells-modern", "title": "Modern and Structured-Data Shells", "intro": "Newer shells that treat pipelines as structured data, not plain text." },
+        { "id": "shells-other", "title": "Other Shells", "intro": "Distinct shell lineages with their own ideas about interaction." }
+      ]
+    },
+    {
+      "id": "customization",
+      "title": "Customization",
+      "intro": "Frameworks, plugins, completions, and prompts that make a shell yours.",
+      "sections": [
+        { "id": "custom-frameworks", "title": "Frameworks and Plugin Managers", "intro": "Curated bundles and plugin managers for opinionated setups." },
+        { "id": "custom-plugins", "title": "Plugins and Completions", "intro": "Single-purpose plugins that improve editing, completion, and suggestions." },
+        { "id": "custom-prompts", "title": "Prompts and Themes", "intro": "Prompt engines and themes that surface Git, runtime, and system context." }
+      ]
+    },
+    {
+      "id": "interactive",
+      "title": "Interactive Tools",
+      "intro": "Day-to-day terminal tools for work, navigation, search, and monitoring.",
+      "sections": [
+        { "id": "tools-productivity", "title": "Productivity", "intro": "Task, note, environment, and everyday command-line helpers." },
+        { "id": "tools-navigation", "title": "Navigation", "intro": "Faster ways to move around the filesystem than plain cd." },
+        { "id": "tools-file-managers", "title": "File Managers", "intro": "Keyboard-driven file browsing and manipulation in the terminal." },
+        { "id": "tools-search", "title": "Search and Find", "intro": "Fast text search and file discovery across directory trees." },
+        { "id": "tools-fuzzy", "title": "Fuzzy Finders", "intro": "Interactive fuzzy filtering for files, history, and pipelines." },
+        { "id": "tools-history", "title": "History", "intro": "Searchable, synced, and context-aware shell history." },
+        { "id": "tools-text-data", "title": "Text and Data Processing", "intro": "Parse, query, and transform JSON, YAML, CSV, XML, and tabular data." },
+        { "id": "tools-pagers", "title": "Pagers and Viewers", "intro": "Read files, logs, diffs, and documents without leaving the terminal." },
+        { "id": "tools-git", "title": "Git", "intro": "Extra Git commands, interactive clients, hooks, and repository tools." },
+        { "id": "tools-monitoring", "title": "System Monitoring", "intro": "Watch processes, resources, logs, and system health live." },
+        { "id": "tools-networking", "title": "Networking and HTTP", "intro": "HTTP clients, download tools, diagnostics, and tiny servers." },
+        { "id": "tools-multimedia", "title": "Multimedia", "intro": "Audio, video, image, and PDF tools driven from the command line." },
+        { "id": "tools-multiplexers", "title": "Terminal Multiplexers", "intro": "Persistent sessions, panes, and workspaces that outlive the terminal." },
+        { "id": "tools-fun", "title": "Fun", "intro": "Games, clocks, sparklines, and other terminal delights." }
+      ]
+    },
+    {
+      "id": "scripting",
+      "title": "Shell Scripting",
+      "intro": "Write, test, package, and manage shell scripts and environments.",
+      "sections": [
+        { "id": "script-libraries", "title": "Libraries and Frameworks", "intro": "Argument parsing, templating, and structure for serious shell scripts." },
+        { "id": "script-testing", "title": "Testing and Linting", "intro": "Static analysis, formatting, and test frameworks for shell code." },
+        { "id": "script-packages", "title": "Package and Version Managers", "intro": "Switch language and tool versions per project without the friction." },
+        { "id": "script-dotfiles", "title": "Dotfiles", "intro": "Dotfile managers and reference setups for reproducible home directories." }
+      ]
+    },
+    {
+      "id": "learning",
+      "title": "Learning",
+      "intro": "Guides, books, cheat sheets, and games for levelling up at the shell.",
+      "sections": [
+        { "id": "learn-guides", "title": "Guides and References", "intro": "Field guides, manuals, and wikis worth bookmarking." },
+        { "id": "learn-books", "title": "Books", "intro": "Book-length treatments of Bash and the command line." },
+        { "id": "learn-cheatsheets", "title": "Cheat Sheets", "intro": "Quick-reference examples and explainers for everyday commands." },
+        { "id": "learn-interactive", "title": "Interactive Learning", "intro": "Tutorials and games that teach by doing." }
+      ]
+    },
+    {
+      "id": "desktop",
+      "title": "Desktop Shells (Wayland)",
+      "intro": "Graphical shells for Wayland compositors — panels, launchers, and widgets, not command-line shells.",
+      "sections": [
+        { "id": "desktop-shells", "title": "Wayland Shells", "intro": "Complete desktop shells built on modern Wayland toolkits." },
+        { "id": "desktop-frameworks", "title": "Shell Frameworks", "intro": "Frameworks for building your own Wayland desktop shell." }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Related Lists",
+      "intro": "Neighbouring awesome lists for terminal tools and specific shells.",
+      "sections": []
+    }
+  ]
+}

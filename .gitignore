@@ -1,0 +1,13 @@
+# Dependencies and tool caches
+node_modules/
+.bun-cache/
+
+# Local mining / model-comparison workspace
+_mining/
+_build/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
